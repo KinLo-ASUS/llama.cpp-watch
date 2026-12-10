@@ -1,8 +1,8 @@
 {
   "repo": "ggml-org/llama.cpp",
   "branch": "master",
-  "last_checked_commit_sha": "3a4d30417d94d6856b60ea3fcf9d4817dd512c58",
-  "last_checked_commit_short": "3a4d304",
-  "last_checked_date": "2026-12-10",
-  "last_report_file": "2026-12-10.md"
+  "last_checked_commit_sha": "62e9a6c5690a52758c4c0e0ae2512b3f5ddb6d1c",
+  "last_checked_commit_short": "62e9a6c",
+  "last_checked_date": "2026-12-11",
+  "last_report_file": "2026-12-11.md"
 }
